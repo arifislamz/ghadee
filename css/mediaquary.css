@@ -1,105 +1,275 @@
-@media only screen and (max-width:1500px) {
-  .body-div{
-    width: 75% !important;
-    }
-}
-@media only screen and (max-width:810px) {
-  .body-div{
-    width: 100% !important;
-    }
-}
-@media screen and (min-width: 412px){
-  .card-img{
-    width: 100%;
-  height: 160px;
-  }
-  .c-sub-img{
-    height: 160px;
+/* Enhanced Responsive Design for Ghadee Watch Store */
 
+/* Extra Large Screens */
+@media only screen and (min-width: 1400px) {
+  .body-div {
+    width: 80% !important;
+    max-width: 1600px;
   }
-}
-@media screen and (min-width: 412px) {
+  
   .cards-contnr {
-    grid-template-columns: auto auto ;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
   }
-  .card-img{
-    width: 100%;
-  height: 175px;
-  }
-  .c-sub-img{
-    height: 175px;
-
-  }
-}
-@media screen and (min-width: 520px) {
-  .cards-contnr {
-    grid-template-columns: auto auto auto auto;
-  }
-}
-
-@media screen and (min-width: 810px) {
-  .cards-contnr {
-    grid-template-columns: auto auto auto auto ;
-  }
-}
-@media screen and (min-width: 1500px) {
-  .cards-contnr {
-    grid-template-columns: auto auto auto auto auto auto auto;
-  }
+  
   .card {
-    height: 280px;
+    height: 320px;
   }
-  .card-sub-contnr {
-    position: relative;
-    top: 15px;
+  
+  .header-contnr {
+    height: 140px;
   }
-  .card-img {
-    height: 165px;
+  
+  .logo-contnr {
+    width: 80px;
+    height: 80px;
   }
-  .c-sub-img {
-    height: 165px;
+  
+  .logo-text {
+    font-size: 20px;
   }
-  .card-text-contnr {
+}
+
+/* Large Screens */
+@media only screen and (max-width: 1200px) {
+  .body-div {
+    width: 90% !important;
+  }
+  
+  .cards-contnr {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+}
+
+/* Medium Screens */
+@media only screen and (max-width: 768px) {
+  .body-div {
+    width: 95% !important;
+  }
+  
+  .header-contnr {
+    height: 120px;
+    padding: 15px;
+  }
+  
+  .logo-contnr {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .logo-text {
+    font-size: 16px;
+    margin-top: 8px;
+  }
+  
+  .cards-contnr {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding-top: 15px;
+  }
+  
+  .card {
+    height: 270px;
+  }
+  
+  .main-headline {
+    font-size: 16px;
+    padding: 12px 15px 8px 12px;
+  }
+  
+  .watch-slider-contnr {
+    width: 98%;
+    margin-bottom: 20px;
+  }
+  
+  .website-button {
+    width: 110px;
+    height: 28px;
+  }
+  
+  .web {
+    font-size: 11px;
+  }
+}
+
+/* Small Screens */
+@media only screen and (max-width: 480px) {
+  .body-div {
+    width: 100% !important;
+  }
+  
+  .header-contnr {
     height: 110px;
+    padding: 10px;
   }
+  
+  .logo-contnr {
+    width: 55px;
+    height: 55px;
+  }
+  
+  .logo-text {
+    font-size: 15px;
+    margin-top: 6px;
+  }
+  
+  .cards-contnr {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    padding: 10px 5px;
+  }
+  
+  .card {
+    height: 250px;
+    max-width: 300px;
+  }
+  
+  .card-img {
+    height: 160px;
+  }
+  
+  .c-sub-img {
+    height: 160px;
+  }
+  
+  .card-text-contnr {
+    height: 70px;
+  }
+  
+  .main-headline {
+    font-size: 15px;
+    padding: 10px 12px 6px 10px;
+  }
+  
+  .website-button {
+    width: 100px;
+    height: 26px;
+  }
+  
+  .web {
+    font-size: 10px;
+  }
+  
   .item-cost {
-    font-size: 17px;
-    position: relative;
-    bottom: 5px;
+    font-size: 15px;
+    left: 5px;
+  }
+  
+  .off-item-cost {
+    font-size: 11px;
     left: 10px;
   }
-  .off-item-cost {
-    font-size: 14px;
-    position: relative;
-    left: 18px;
-    top: 0px;
-  }
+  
   .amazon-button {
-    height: 35px;
-    width: 120px;
-    border-radius: 15px;
+    width: 90px;
+    height: 26px;
   }
-  .amzn-btn-text{
-      position: relative;
-      left: 3px;
-      font-size: 18px;
+  
+  .amzn-btn-text {
+    font-size: 13px;
   }
-  .bxl-amazon{
-      font-size: 25px;
-      position: relative;
-      top: 5px;
+  
+  .bxl-amazon {
+    font-size: 18px;
   }
-  .c-text{
-      font-size:10px ;
-  }
-
 }
-@media only screen and (max-width:450px){
-  .ads-text-spnsrd {
-    position: absolute;
-    right: 13px;
-    bottom: -1px;
-    font-size: 7px;
-    color: grey;
+
+/* Extra Small Screens */
+@media only screen and (max-width: 360px) {
+  .cards-contnr {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .card {
+    width: 100%;
+    height: 240px;
+  }
+  
+  .header-contnr {
+    height: 100px;
+  }
+  
+  .logo-contnr {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .logo-text {
+    font-size: 14px;
+  }
+  
+  .website-button {
+    width: 90px;
+    height: 24px;
+  }
+  
+  .web {
+    font-size: 9px;
+  }
+  
+  .main-headline {
+    font-size: 14px;
+  }
+}
+
+/* High DPI Displays */
+@media only screen and (-webkit-min-device-pixel-ratio: 2),
+       only screen and (min-resolution: 192dpi) {
+  .logo-contnr {
+    border-width: 2px;
+  }
+  
+  .card {
+    border-width: 1px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .ads-01 {
+    background-color: #1a1a1a;
+  }
+  
+  .c-sub-img {
+    background-color: #2d2d2d;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .watch-link,
+  .logo-contnr,
+  .ads-01 {
+    transition: none;
+    animation: none;
+  }
+  
+  .card:hover,
+  .watch-link:hover,
+  .logo-contnr:hover {
+    transform: none;
+  }
+}
+
+/* Print styles */
+@media print {
+  .watch-slider-contnr,
+  .amazon-button,
+  .swiper-pagination {
+    display: none;
+  }
+  
+  .card {
+    break-inside: avoid;
+    box-shadow: none;
+    border: 1px solid #ccc;
+  }
+  
+  .header-contnr {
+    background: white;
+    color: black;
   }
 }
